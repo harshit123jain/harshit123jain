@@ -1,4 +1,4 @@
-A Master of Computer Applications (MCA) graduate with a passion for software development, I excel in Java, Python, and JavaScript, combining strong analytical skills and a detail-oriented approach to solve complex problems leveraging my knowledge of object-oriented programming and data structures. I thrive in team settings, driven by a commitment to continuous learning and a determination to contribute significantly to organizational success.
+Software Engineer with hands-on experience in Python, JavaScript, Angular, REST APIs, PostgreSQL, and AWS. Experienced in developing enterprise applications, client management systems, CRUD applications. Strong foundation in object-oriented programming, data structures, API integration, database management, and Agile development. Analytical and detail-oriented developer focused on building scalable, maintainable, and user-centric software solutions while continuously learning and adapting to new technologies.
 - ### :hammer_and_wrench: Languages and Tools :
 <div>
   <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
