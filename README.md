@@ -1,16 +1,98 @@
-Software Engineer with hands-on experience in Python, JavaScript, Angular, REST APIs, PostgreSQL, and AWS. Experienced in developing enterprise applications, client management systems, CRUD applications. Strong foundation in object-oriented programming, data structures, API integration, database management, and Agile development. Analytical and detail-oriented developer focused on building scalable, maintainable, and user-centric software solutions while continuously learning and adapting to new technologies.
-- ### :hammer_and_wrench: Languages and Tools :
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-<div id="header" align="left">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  
-<!---
-harshit123jain/harshit123jain is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Hi, I'm Harshit 👋
+
+### Software Engineer | Python Developer | Angular Developer | Aspiring AI Engineer
+
+Software Engineer with hands-on experience building enterprise applications, client management systems, CRUD applications, and RESTful APIs.
+
+I work with **Python, JavaScript, Angular, PostgreSQL, and AWS**, with a strong foundation in object-oriented programming, data structures, API integration, database management, and Agile development.
+
+I'm passionate about developing scalable, maintainable, and user-centric applications while continuously exploring modern software engineering and AI technologies.
+
+---
+
+## 🚀 Technical Skills
+
+**Programming Languages**
+- Python
+- JavaScript
+- SQL
+
+**Frontend Development**
+- Angular
+- HTML5
+- CSS3
+- TypeScript
+
+**Backend Development**
+- Python
+- FastAPI
+- REST APIs
+- Node.js
+
+**Databases**
+- PostgreSQL
+- MongoDB
+- Redis
+
+**Cloud & DevOps**
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- Jenkins
+- Git & GitHub
+
+**AI & Generative AI**
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+- LangChain
+- LangGraph
+- Model Context Protocol (MCP)
+- Ollama
+
+---
+
+## 💻 Development Interests
+
+- Full Stack Application Development
+- Backend Engineering & Microservices
+- REST API Development
+- Database Design & Optimization
+- Cloud-Native Applications
+- AI Agent Engineering
+- Generative AI & RAG Systems
+- Workflow Automation
+
+---
+
+## 📌 Featured Projects
+
+Here are some areas I'm actively building projects in:
+
+- **Enterprise Applications:** Scalable applications with Angular, Python, and PostgreSQL.
+- **AI Agent Systems:** Intelligent multi-agent systems with planning, memory, and tool execution.
+- **RAG Applications:** Document processing, semantic search, and context-aware retrieval.
+- **Automation Systems:** API-driven workflows and intelligent task automation.
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Python & Backend Engineering
+- System Design & Microservices
+- Advanced Angular Development
+- Docker & Kubernetes
+- AWS Cloud Architecture
+- LangGraph & Multi-Agent Orchestration
+- Advanced RAG & MCP
+
+---
+
+## 🎯 Career Objective
+
+To grow as a Software Engineer and AI Engineer by building production-grade applications, distributed systems, and intelligent automation solutions that solve real-world problems.
+
+---
+
+⭐ *Building, learning, and improving one project at a time.*
